@@ -1,0 +1,53 @@
+AUTOPSYYYYYYY----------------------------------------------------------------------------------
+Open Autopsy.
+Click Create New Case.
+Enter Case Name and Base Directory → Click Next → Finish.
+Click Add Data Source.
+Select Disk Image or VM File → Click Next.
+Click Browse and select the evidence file (.img, .E01, etc.).
+Click Next → Finish.
+Wait for indexing to complete.
+In the left panel, open Views → File Types.
+Select the required file.
+Click Hex or Hex Viewer to view the file header (magic number).
+Verify the file type from its header.
+Right-click the file → Extract File(s) to recover it.
+
+------------------------------------------------------------------------------------------------
+2ND BY USING FTK IMAGER 
+
+To identify and recover files using FTK Imager.
+
+Steps
+Open FTK Imager.
+Click File → Add Evidence Item.
+Select Image File → Next.
+Click Browse and select the evidence image (.img or .E01).
+Click Finish.
+Expand the evidence tree on the left.
+Browse to the required file.
+Click the file to view its details.
+Click View → Hex View (or the Hex tab) to see the file header (magic number).
+Verify the file type.
+Right-click the file.
+Click Export Files.
+Choose a destination folder and click OK.
+-----------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------
+
+--------XXXXXXXXXXX------------XLITTLE EXTRA BY CHATGPTX---------------XXXXXXXXXXXXXXX---------------XXXXXXXXXXXXXXXX-------------------XXXXXXXXXX-
+
+Practical 4(C): File Type Identification Using Linux
+Aim
+
+To identify the file type using the Linux file command.
+
+Open Terminal and run:
+
+pwd                              # Show current directory
+ls                               # List files
+cd Downloads                     # Go to Downloads
+ls                               # Check the evidence file
+file sample.jpg                  # Identify file type
+xxd sample.jpg | head            # View file header (magic number)
+cp sample.jpg ~/Desktop/         # Recover (copy) the file
