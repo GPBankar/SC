@@ -1,0 +1,49 @@
+Autopsy Practical – Step-by-Step Workflow
+
+Step 1: Install Autopsy on your Windows system and launch the application.
+
+Step 2: Click "Create New Case" from the home screen.
+
+Step 3: Enter the Case Name (e.g., USB Investigation), choose the Base Directory where the case will be saved, enter the Case Number (optional), and provide the Examiner Name.
+
+Step 4: Click Next and then Finish to create the forensic case.
+
+Step 5: Click "Add Data Source" to add the evidence you want to investigate.
+
+Step 6: Select "Disk Image or VM File" since the evidence is usually an image file such as .E01, .img, or .dd, and click Next.
+
+Step 7: Click Browse, navigate to the location of the evidence file, select the required image (Forensic_Practical.E01, image1.img, etc.), click Open, and then click Next.
+
+Step 8: The Ingest Modules window will appear. Leave all the default modules checked (such as File Type Identification, Keyword Search, Recent Activity, Embedded File Extractor, etc.), click Next, and then click Finish.
+
+Step 9: Wait until Autopsy finishes processing the evidence. Depending on the image size, this may take a few seconds or several minutes.
+
+Step 10: After processing is complete, expand Data Sources in the left panel and then expand the imported image file.
+
+Step 11: Expand the File System section to view all folders and directories contained in the evidence.
+
+Step 12: Browse through folders such as Documents, Desktop, Downloads, Users, Pictures, and other directories until you locate the required file.
+
+Step 13: Click the required file (for example, secret.txt) to open it. The file contents will be displayed in the Content/Text Viewer.
+
+Step 14: If required, click the Metadata tab to view information such as the file name, size, creation date, modification date, owner, and file path.
+
+Step 15: If required, click the Hex tab to examine the hexadecimal representation of the file.
+
+Step 16: To recover the file, right-click the required file and select "Extract File(s)" or "Export".
+
+Step 17: Choose the destination folder where you want to save the recovered file and click Save.
+
+Step 18: If the required file is not found in the normal folders, expand Views and open the Deleted Files section to search for deleted files.
+
+Step 19: If the file is still not found, check the Unallocated Space section because deleted files or file fragments may still exist there.
+
+Step 20: If you know the file name or a keyword contained in the file, use the Keyword Search feature to search the entire image for words such as secret, password, account, or the expected filename.
+
+Step 21: Review the search results, locate the required file, and recover or export it if necessary.
+
+Step 22: After completing the investigation, save your work and close the case or exit Autopsy.
+
+Exam Shortcut (Remember This Sequence)
+
+Install Autopsy → Create New Case → Add Data Source → Select Disk Image (.E01/.img/.dd) → Process Image → Expand Data Sources → Open File System → Browse Files → Open Required File → View Content/Metadata/Hex → Export File → Check Deleted Files → Check Unallocated Space → Perform Keyword Search → Recover File → Save Work → Close Case.
