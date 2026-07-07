@@ -1,0 +1,30 @@
+sudo apt update                            # Update package list
+
+sudo apt install python3 python3-pip git -y    # Install Python, pip and Git
+
+cd Downloads                              # Go to Downloads folder
+
+git clone https://github.com/volatilityfoundation/volatility3.git   # Download Volatility 3
+
+cd volatility3                            # Open Volatility folder
+
+pip3 install -r requirements.txt          # Install required Python libraries
+
+python3 vol.py -h                         # Verify Volatility installation
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Open Terminal and run:
+
+cd ~/Downloads/volatility3                     # Go to Volatility folder
+
+python3 vol.py -f ../memory.raw windows.info   # Identify the Operating System
+
+python3 vol.py -f ../memory.raw windows.pslist # List running processes
+
+python3 vol.py -f ../memory.raw windows.pslist | grep python   # Find Python process
+
+python3 vol.py -f ../memory.raw windows.cmdline   # View command line
+
+cd ~                                           # Return to Home directory
