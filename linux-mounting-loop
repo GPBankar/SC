@@ -1,0 +1,26 @@
+pwd                             # Show current location
+ls                              # Show files/folders
+cd Downloads                    # Go to Downloads folder
+ls                              # Check that evidence.img is present
+
+sudo mkdir /mnt/evidence        # Create a mount point
+
+sudo mount -o loop evidence.img /mnt/evidence   # Mount the image
+
+cd /mnt/evidence                # Enter the mounted image
+ls                              # View files inside the image
+
+find . -name "secret.txt"       # Search for secret.txt
+cat secret.txt                  # Open and read secret.txt
+
+cd ~                            # Return to Home directory
+
+sudo umount /mnt/evidence       # Unmount the image safely
+-----------------------------------------------------------------------------
+
+If find returns something like:
+./Documents/secret.txt
+
+Then use:
+
+cat ./Documents/secret.txt      # Read the file from its location
